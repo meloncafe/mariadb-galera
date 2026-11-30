@@ -2,7 +2,7 @@
 # Based on official MariaDB image with devsaurus automation scripts
 # SPDX-License-Identifier: MIT
 
-ARG MARIADB_VERSION=13.0
+ARG MARIADB_VERSION=13.1
 
 FROM mariadb:${MARIADB_VERSION}
 
